@@ -1,0 +1,112 @@
+body {
+    margin: 0;
+    background: #e6ecf0;
+    display: flex;
+    flex-direction: column;
+}
+
+
+.Header {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 20px;
+    background-color: #680021;
+
+}
+
+.projetos {
+    margin-left: 30px;
+
+}
+
+.Header h1 {
+    font-size: 30px;
+    margin-left: 300px;
+    align-items: center;
+    color: #e6ecf0;
+
+
+}
+
+.Header h2 {
+    color: #e6ecf0;
+    text-align: center;
+    margin-left: 50px;
+}
+
+.container {
+    display: flex;
+    flex-direction: row;
+
+
+}
+
+nav {
+    display: flex;
+    flex-direction: column;
+    background-color: #680021;
+padding-top: 30px;
+
+
+}
+
+a {
+    font-size: 22px;
+    text-decoration: none;
+    margin: 15px;
+    color: aliceblue;
+}
+
+main {
+
+    height: 100vh;
+    width: 80%;
+}
+
+.introducao{
+ display: flex;
+ flex-direction: row;
+
+}
+
+.introducao2 h2{
+    color:#070707;
+    font-size: 15px;
+    color: #e6ecf0;
+
+}
+
+.introducao2{
+
+    background-color: #000000;
+    padding: 20px;
+    margin: 30px;
+    
+}
+
+
+.introducao3{
+    background-color: #000000;
+    margin:30px;
+    color: #e6ecf0;
+    font-family:'Times New Roman', Times, serif;
+
+}
+
+.introducao3 p{
+    margin: 30px;
+    font-size: 20px;
+    text-align: center;
+}
+
+.context{
+    background-color: #000000;
+    margin: 30px;
+    color: #e6ecf0;
+}
+
+.context p{
+    padding: 30px;
+    text-align: center;
+}
